@@ -1,14 +1,15 @@
 {
   "name": "video-text-remover-cli",
-  "version": "0.1.0",
-  "description": "CLI for Video Text Remover — remove text, subtitles, and watermarks from videos via the videotextremover.org API.",
+  "version": "0.1.1",
+  "description": "Remove burned-in text, subtitles, and watermarks from videos via the command line.",
   "type": "module",
   "bin": {
     "video-text-remover": "dist/cli.js",
     "vtr": "dist/cli.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -20,19 +21,21 @@
     "node": ">=20"
   },
   "license": "MIT",
+  "author": "CoderLim <https://github.com/CoderLim>",
+  "homepage": "https://videotextremover.org",
+  "bugs": {
+    "url": "https://github.com/CoderLim/video-text-remover-cli/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/CoderLim/video-text-remover-cli.git"
+    "url": "git+https://github.com/CoderLim/video-text-remover-cli.git"
   },
   "keywords": [
-    "video",
-    "text-removal",
-    "watermark",
-    "subtitle",
-    "cli"
+    "videotextremover"
   ],
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.3"
-  }
+  },
+  "packageManager": "pnpm@10.33.0+sha512.10568bb4a6afb58c9eb3630da90cc9516417abebd3fabbe6739f0ae795728da1491e9db5a544c76ad8eb7570f5c4bb3d6c637b2cb41bfdcdb47fa823c8649319"
 }
